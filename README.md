@@ -1,23 +1,21 @@
-# 💫 About Me:
-🔭 I'm passionate about data, and you can find a variety of projects on my GitHub that reflect my experience in different areas of computer science. In particular, I have developed projects in Cybersecurity with Python, Frontend, and C language. However, my specialty and main focus is in the field of Data Analysis and Science. Therefore, you will find a wide range of projects focused on this field, that showcase my ability in data handling and analysis, as well as my capacity to create innovative solutions.<br>
+# Lucía López Fuentes
 
-🌱 I have just completed a Master's Degree in Data Science and Business Analytics with IMF Business School and Nebrija University. I'm about to take two courses to improve my skills and knowledge in the field of data science: one in Artificial Intelligence and Machine Learning at UMA, and another on the cloud computing platform AZURE. Both courses will allow me to expand my knowledge in data processing and analysis for my professional development in the field of data science.<br>
+**Business Data Analyst · BI & automation · AI applied to data**
 
+I turn customer data into retention and growth decisions. Since 2023 I have analysed 18 telecom brands, built churn models on 100,000+ customers and automated reports that saved 500+ hours.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/lucía-lópez-fuentes)[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/llflucia)  
+**Stack:** SQL (BigQuery, PostgreSQL) · Python (pandas, scikit-learn) · Power BI (DAX, Power Query) · Tableau · LLM workflows
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Sever-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Scala](https://img.shields.io/badge/scala-%23DC322F.svg?style=for-the-badge&logo=scala&logoColor=white)   ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=azure-devops&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![ApacheCassandra](https://img.shields.io/badge/cassandra-%231287B1.svg?style=for-the-badge&logo=apache-cassandra&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)  ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Prezi](https://img.shields.io/badge/Prezi-%23000000.svg?style=for-the-badge&logo=Prezi&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=luciallf&theme=radical&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=luciallf&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=luciallf&theme=radical&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+## Projects
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+| Project | What it answers | Tools | Status |
+| --- | --- | --- | --- |
+| [E-commerce funnel](https://github.com/luciallf/ecommerce-funnel-sql) | Where an online store loses its buyers, and what fixing it is worth | SQL, BigQuery, GA4 | In progress |
+| Telecom churn & retention ROI | Which customers to call, given the cost of the campaign | Python, scikit-learn | Coming soon |
+| Spanish telecom market | Who wins customers: market share and number portability | Power BI, DAX | Coming soon |
+| Customer reviews with AI | Which complaints drag ratings down | LLM, Python, SQL | Coming soon |
+| Text-to-SQL assistant | Ask the database in plain language, measured on 30 test questions | LLM, SQL, Streamlit | Coming soon |
 
----
-[![](https://visitcount.itsvg.in/api?id=luciallf&icon=0&color=0)](https://visitcount.itsvg.in)
+## Contact
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+[Portfolio](https://luciallf.github.io) · [LinkedIn](https://linkedin.com/in/luciallf)
